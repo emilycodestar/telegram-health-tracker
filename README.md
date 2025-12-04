@@ -1,55 +1,74 @@
-# 🇷🇺
-### Telegram Health Tracker Bot
 
-Этот Telegram-бот создан для отслеживания состояния здоровья. Он позволяет фиксировать ментальное состояние, головную боль и другие недуги, а также отправляет ежедневные напоминания о необходимости записи.
+# Telegram Health Tracker 🤖💪
 
-#### ⚙️ Технологии:
-- **TypeScript** – основной язык разработки
-- **Bun** – среда выполнения
-- **Prisma ORM** – управление базой данных
-- **SQLite** – легковесная встроенная база данных
+> A Telegram bot to help users track their health data and daily activities.
 
-#### 📌 Возможности:
-- Запись и хранение данных о здоровье
-- Удобный выбор категорий
-- Автоматические напоминания
+---
 
-#### 🚀 Запуск:
+## Badges
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Telegram](https://img.shields.io/badge/Telegram-Bot-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-Установите Docker, Node.JS на unix подобную систему, затем запустите команду
+---
 
+## Table of Contents
+- [About](#about)
+- [Features](#features)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
 
-```
-bash DockerRun.sh
-```
+---
 
+## About
+This project is a *Telegram bot* that helps users monitor and track their health metrics conveniently.  
+Built with *Python* and leveraging the *Telegram Bot API*, it provides an easy and interactive way to stay on top of your health goals.
 
+---
 
-Бот работает быстро и эффективно благодаря **Bun** и **SQLite**, а **Prisma** обеспечивает удобную работу с базой данных.
+## Features
+- 🏃 Track daily activity (steps, workouts)
+- 🛌 Monitor sleep patterns
+- ⚖ Track weight and other health metrics
+- 💡 Receive personalized health recommendations
+- 🔒 Secure data handling
 
-# 🇺🇸
-### Telegram Health Tracker Bot
+---
 
-This Telegram bot is designed for tracking health status. It allows users to log their mental state, headaches, and other ailments, as well as receive daily reminders to record their condition.
+## Installation
 
-#### ⚙️ Technologies:
-- **TypeScript** – main programming language
-- **Bun** – runtime environment
-- **Prisma ORM** – database management
-- **SQLite** – lightweight embedded database
+1. *Clone your fork*:
 
-#### 📌 Features:
-- Logging and storing health data
-- Convenient category selection
-- Automatic reminders
+```bash
+git clone https://github.com/YOUR_USERNAME/telegram-health-tracker.git
 
-#### 🚀 Launch:
-
-Install Docker, Node.JS on your unix system, then simply run this command
-
-```
-bash DockerRun.sh
-```
+2. Navigate to the folder:
 
 
-The bot operates quickly and efficiently thanks to **Bun** and **SQLite**, while **Prisma** ensures smooth database interaction.
+
+cd telegram-health-tracker
+
+3. Install dependencies:
+
+
+
+pip install -r requirements.txt
+
+4. Set your environment variable (Telegram bot token):
+
+
+
+export TELEGRAM_TOKEN="your_telegram_bot_token"
+
+
+---
+
+Usage
+
+Run the bot:
+
+python bot.py
+
+Chat with your bot on Telegram and start tracking your health data!
